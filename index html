@@ -8,3 +8,12 @@
       <p>Discover your next favourite style</p>
    </body>
 </html>
+<h2>New arrivals</h2>
+<p>Explore clothes, shoes, bags and accessories</p>
+<a href="shop.html">visit the shop</a>
+<ul>
+    <li>clothing</li>
+    <li>shoes</li>
+   <li>bags</li>
+    <li>accessories</li>
+</ul>
