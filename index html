@@ -19,3 +19,8 @@
 </ul>
 <img src=images/bag.jpg" alt="brown leather handbag">
 <button>add to cart</button>
+<label for="email"<Email</label>
+<input id="email"type="email>
+    <h2>Our story</h2>
+    <p> A store worth shopping.</p>
+</section>
