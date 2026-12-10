@@ -11,7 +11,7 @@
 
 <h2>Chritmass New arrival clothes</h2>
      <p>Check out the new clothes and bags</p>
-<a ref="leostore.html"<visit the store</a>
+<a href="leostore.html"<visit the store</a>
    <ul>
         <li>clothes</li>
         <li>bags</li>
@@ -19,4 +19,21 @@
         <li>shoes</li>
         <li>watches</li>
 </ul>
+<img src="product.jpg"alt="our latest collection">
+<button>shop now<button>
+<a href="#shop">Explore collection</a>
+<input type="search" plceholder="search products">
 
+<section id="shop">
+<h2>our products</h2>
+</section>
+
+<div class="products-card">
+<h3>premium sneakers</h3>
+<p>1000ksh</p>
+<button>add to cart</button>
+</div>
+
+<footer>
+<P> @2026 leo stores. All rights reserved</p>
+</footer>
