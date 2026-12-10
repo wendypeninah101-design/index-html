@@ -1,1 +1,10 @@
-
+<!doctype html>
+<html>
+   <head>
+       <title>My first page</title>
+   </head>
+    <body>
+      <h1>Welcome to leo stores</h1>
+      <p>Discover your next favourite style</p>
+   </body>
+</html>
